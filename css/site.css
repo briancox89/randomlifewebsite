@@ -1,0 +1,160 @@
+@font-face{font-family:"Abril Fatface";font-weight:400;font-display:swap;src:url(../fonts/abril-fatface.woff) format("woff")}
+@font-face{font-family:"Grenze Gotisch";font-weight:100 900;font-display:swap;src:url(../fonts/grenze-gotisch.woff) format("woff")}
+@font-face{font-family:"IM Fell Double Pica";font-weight:400;font-display:swap;src:url(../fonts/im-fell-double-pica.woff) format("woff")}
+@font-face{font-family:"Jost";font-weight:100 900;font-display:swap;src:url(../fonts/jost.woff) format("woff")}
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(../fonts/inter-400.woff) format("woff")}
+@font-face{font-family:Inter;font-weight:500;font-display:swap;src:url(../fonts/inter-500.woff) format("woff")}
+@font-face{font-family:Inter;font-weight:700;font-display:swap;src:url(../fonts/inter-700.woff) format("woff")}
+@font-face{font-family:Inter;font-weight:800;font-display:swap;src:url(../fonts/inter-800.woff) format("woff")}
+
+:root{--ink:#1F2A44;--paper:#EDF1F4;--yellow:#F1BD37;--teal:#14524E;--line:#CBD3DD}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);font-size:18px;line-height:1.55;overflow-wrap:break-word}
+img{max-width:100%}
+a{color:var(--ink)}
+a:hover{color:#0E5F5A}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0}
+.blank{outline:2px dashed currentColor;outline-offset:2px;padding:0 4px}
+.wrap{max-width:1120px;margin-left:auto;margin-right:auto;padding-left:24px;padding-right:24px}
+.wrap-in{max-width:1120px;margin:0 auto;padding-left:24px;padding-right:24px}
+
+.f-1327{font-family:'Grenze Gotisch',Georgia,serif;font-weight:600}
+.f-1745{font-family:'IM Fell Double Pica',Georgia,serif;font-weight:400}
+.f-1851{font-family:'Abril Fatface',Georgia,serif;font-weight:400}
+.f-1962{font-family:Jost,Inter,sans-serif;font-weight:700}
+.f-2026{font-family:Inter,system-ui,sans-serif;font-weight:800;letter-spacing:-.045em}
+
+/* game page: top and year picker */
+.yellow{background:var(--yellow)}
+.top{padding-top:24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;font-size:20px;min-height:44px}
+.brand-icon{display:block;width:40px;height:40px;border-radius:9px}
+.top nav{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:16px;font-weight:500}
+.top nav a{min-height:44px;display:flex;align-items:center}
+.hero{padding-top:48px;padding-bottom:72px}
+.intro{margin:0 0 28px;font-size:20px;line-height:1.5;max-width:33em;font-weight:500}
+.years{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px}
+.yr{line-height:1;min-width:96px;min-height:56px;padding:0 18px;border:2px solid var(--ink);border-radius:0;cursor:pointer;background:var(--yellow);color:var(--ink)}
+.yr.f-1327{font-size:32px}.yr.f-1745{font-size:28px}.yr.f-1851{font-size:25px}.yr.f-1962{font-size:26px}
+.yr.f-2026{font-size:24px;letter-spacing:normal}
+.yr:hover{background:#FFD86B}
+.yr[aria-pressed=true]{background:var(--ink);color:#fff}
+.life h1{margin:0 0 24px;line-height:1;text-wrap:balance;min-height:2em}
+.life h1 span{display:block}
+.h-1327{font-family:'Grenze Gotisch',Georgia,serif;font-weight:600;font-size:clamp(58px,9.6vw,128px)}
+.h-1745{font-family:'IM Fell Double Pica',Georgia,serif;font-weight:400;font-size:clamp(50px,8.4vw,112px);letter-spacing:-.01em}
+.h-1851{font-family:'Abril Fatface',Georgia,serif;font-weight:400;font-size:clamp(46px,7.8vw,104px);letter-spacing:-.01em}
+.h-1962{font-family:Jost,Inter,sans-serif;font-weight:700;font-size:clamp(48px,8vw,108px);letter-spacing:-.03em}
+.h-2026{font-family:Inter,system-ui,sans-serif;font-weight:800;font-size:clamp(44px,7.4vw,98px);letter-spacing:-.045em}
+.cols{display:flex;flex-wrap:wrap;gap:32px 56px;align-items:flex-start}
+.col-story{flex:1 1 380px;min-width:0}
+.col-result{flex:1 1 420px;min-width:0;min-height:300px;display:flex;flex-direction:column;gap:16px}
+.story{margin:0 0 24px;font-size:24px;line-height:1.45;max-width:24em}
+.choices{display:flex;flex-wrap:wrap;gap:12px}
+.pick{font:inherit;font-weight:700;text-align:left;flex:1 1 200px;min-height:64px;padding:12px 18px;border:2px solid var(--ink);border-radius:12px;cursor:pointer;background:#fff;color:var(--ink)}
+.pick:hover{background:var(--paper)}
+.pick[aria-pressed=true]{background:var(--ink);color:#fff}
+.waiting{margin:0;font-size:18px;max-width:26em;padding-top:6px}
+.card{background:#fff;border-radius:12px;padding:28px 28px 24px;display:flex;flex-direction:column;gap:20px}
+.card p,.card h2{margin:0}
+.picked{font-size:20px;line-height:1.3}
+.later{border-top:2px solid var(--line);padding-top:18px}
+.card .later-head{margin:0 0 8px;font-weight:800;font-size:22px}
+.card .next{font-size:16px;color:#4A5468}
+
+/* game page: the rest */
+.big{margin:0 0 16px;font-size:44px;line-height:1.1;font-weight:800;letter-spacing:-.02em}
+.play{padding-top:96px;padding-bottom:40px}
+.play .big{max-width:16em;text-wrap:balance}
+.history .big{text-wrap:balance}
+.play .lead{margin:0 0 56px;max-width:34em;font-size:20px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:56px 40px}
+figure{margin:0}
+.shot{display:block;width:100%;height:auto;aspect-ratio:132/186;border-radius:28px;border:2px solid var(--ink)}
+figcaption{padding-top:20px}
+figcaption strong{font-size:21px}
+.family{padding:96px 0 104px}
+.family .lead{margin:0 0 44px;max-width:34em;font-size:20px}
+.names{margin:0;font-size:clamp(30px,4.6vw,54px);line-height:1.22;color:var(--teal)}
+.names .f-1327{font-size:1.14em}
+.names .f-1745{font-size:1.04em}
+.names .f-1962,.names .f-2026{font-weight:700}
+.names .f-2026{letter-spacing:-.02em}
+.teal{background:var(--teal);color:#fff}
+.history{padding-top:88px;padding-bottom:88px;display:flex;flex-wrap:wrap;gap:40px 72px}
+.history-intro{flex:1 1 320px;min-width:0}
+.history-intro p{margin:0;font-size:20px}
+.history dl{flex:1 1 420px;min-width:0;margin:0;display:flex;flex-direction:column;gap:28px}
+.history dt{font-weight:800;font-size:21px}
+.history dd{margin:4px 0 0}
+.paths{padding-top:104px;padding-bottom:48px}
+.paths h2{margin:0 0 24px;font-size:clamp(40px,6.6vw,80px);line-height:1.04;font-weight:800;letter-spacing:-.035em;text-wrap:balance}
+.paths p{margin:0;max-width:32em;font-size:20px}
+.questions{padding-top:72px;padding-bottom:96px}
+.questions .big{margin-bottom:24px}
+.faq{max-width:760px}
+details{border-top:2px solid var(--ink);padding:18px 0}
+details:last-child{border-bottom:2px solid var(--ink)}
+summary{cursor:pointer;font-weight:700;font-size:20px;min-height:32px}
+details p{margin:10px 0 0}
+
+/* game page: footer */
+.navy{background:var(--ink);color:#fff}
+.navy a,.navy a:hover{color:#fff}
+.navy a:focus-visible{outline-color:#fff}
+.foot{padding-top:56px;padding-bottom:56px;display:flex;flex-wrap:wrap;gap:32px 64px;justify-content:space-between}
+.follow{flex:1 1 320px;min-width:0}
+.follow-head{margin:0 0 6px;font-size:28px;line-height:1.2;font-weight:800}
+.follow p:last-child{margin:0;max-width:26em}
+.foot nav{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center}
+.foot nav a{min-height:44px;display:flex;align-items:center}
+
+/* studio home */
+.studio-top{padding-top:40px;padding-bottom:56px;display:flex;flex-wrap:wrap;gap:20px 56px;align-items:baseline;justify-content:space-between}
+.studio-top h1{margin:0;font-size:28px;line-height:1.2;font-weight:800;letter-spacing:-.01em}
+.studio-top p{margin:0;flex:0 1 30em;font-size:20px}
+.feature-in{padding-top:72px;padding-bottom:80px}
+.yearline{margin:0 0 8px;font-size:clamp(22px,6.3vw,84px);line-height:1.02;display:flex;flex-wrap:wrap;gap:0 .3em;align-items:baseline}
+.feature-row{display:flex;flex-wrap:wrap;gap:28px 56px;align-items:flex-end;justify-content:space-between;padding-top:36px}
+.feature-text{flex:1 1 420px;min-width:0}
+.feature-name{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.feature-icon{display:block;width:48px;height:48px;border-radius:11px}
+.feature h2,.tile h2{margin:0;font-size:36px;line-height:1.1;font-weight:800;letter-spacing:-.02em}
+.feature-text p{margin:0;font-size:20px;max-width:30em}
+.button{display:inline-flex;align-items:center;min-height:60px;padding:0 28px;background:var(--ink);color:#fff;border-radius:12px;font-weight:700;font-size:19px;text-decoration:none}
+.button:hover{color:#fff;background:#2C3A5C}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.tile{padding:72px 24px;min-height:360px;display:flex;flex-direction:column;justify-content:flex-end}
+.tile h2{margin-bottom:10px}
+.tile p{margin:0 0 20px;font-size:20px;max-width:24em}
+.tile a{align-self:flex-start;color:inherit;font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+.tile a:hover{color:inherit}
+.tile a:focus-visible{outline-color:currentColor}
+.studio-foot{padding-top:56px;padding-bottom:56px;display:flex;flex-wrap:wrap;gap:16px 56px;justify-content:space-between}
+.write{margin:0;font-size:20px;font-weight:700}
+.write a,.follow a{overflow-wrap:anywhere}
+.studio-foot nav{display:flex;flex-wrap:wrap;gap:4px 28px}
+.studio-foot nav a{min-height:44px;display:flex;align-items:center}
+
+/* privacy, support */
+.doc-top,.doc,.doc-foot{max-width:680px;margin:0 auto;padding-left:20px;padding-right:20px}
+.doc-top{padding-top:24px}
+.doc-top .brand{display:inline-flex}
+.doc{padding-top:32px}
+.doc h1{font-size:40px;line-height:1.1;font-weight:800;letter-spacing:-.02em;margin:0 0 8px}
+.doc h2{font-size:22px;line-height:1.3;font-weight:800;margin:32px 0 6px}
+.doc .sub{color:#4A5468;margin:0 0 20px}
+.doc .card{display:block;padding:18px 20px}
+.doc-foot{padding-top:24px;padding-bottom:56px;margin-top:40px;border-top:2px solid var(--ink)}
+.doc-foot nav{display:flex;flex-wrap:wrap;gap:4px 28px}
+.doc-foot nav a{min-height:44px;display:flex;align-items:center}
+.doc-foot p{margin:8px 0 0;font-size:16px}
+
+/* page not found */
+.missing{min-height:100vh;display:flex;align-items:center}
+.missing h1{font-size:clamp(40px,7vw,80px);line-height:1.05;font-weight:800;letter-spacing:-.035em;margin:0 0 16px}
+.missing p{font-size:20px}
+.missing-links{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
+.missing-links .button{color:#fff}
